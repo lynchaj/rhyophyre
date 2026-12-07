@@ -3,7 +3,7 @@
 rhyophyre is a Z180-based single-board computer with an NEC µPD7220 / Zilog Z7220A Graphics Display Controller. The prototype provides a 640 × 480, 16-color VGA display, PS/2 keyboard and mouse interfaces, IDE storage support, and RomWBW compatibility.
 
 <p align="center">
-  <img src="(https://github.com/lynchaj/rhyophyre/blob/main/Prototype/Z180GDC%20V1%20photos/Z180%20GDC%20V1%20fully%20populated%20thumbnail.jpg)" alt="Fully populated rhyophyre prototype board">
+  <img src="[https://github.com/lynchaj/rhyophyre/blob/main/Prototype/Z180GDC%20V1%20photos/Z180%20GDC%20V1%20fully%20populated%20thumbnail.jpg" alt="Fully populated rhyophyre prototype board">
 </p>
 
 ## Repository layout
